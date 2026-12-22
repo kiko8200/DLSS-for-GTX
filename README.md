@@ -32,7 +32,10 @@ See [BUILD.md](BUILD.md) for source revisions, dependency setup, and packaging i
 
 ---
 
+<a id="简体中文"></a>
 # 中文说明
+
+[English](#english) | [简体中文](#简体中文)
 
 DLSS for GTX 是一个独立的社区兼容性项目，旨在让选定的 NVIDIA GTX GPU 支持游戏内 DLSS 超分辨率功能。v0.1.0 将 OptiScaler 0.9.5、OptiPatcher 和项目配置打包，用于兼容性测试。本项目与 NVIDIA 无关联。
 
