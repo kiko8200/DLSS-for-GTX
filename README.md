@@ -1,6 +1,6 @@
-# DLSS for GTX
+## DLSS for GTX
 
-[简体中文](README_ZH.md)
+[English](README.md) | [简体中文](README_ZH.md)
 
 An independent community project intended to enable games to use NVIDIA's official DLSS Super Resolution on selected NVIDIA GTX GPUs. OptiPatcher applies game-specific patches that expose the game's DLSS options. When DLSS is selected, rendering uses the game's integrated NVIDIA DLSS implementation. OptiScaler 0.9.5 is included to load `OptiPatcher.asi` and provide an overlay for checking plugin status and confirming that GPU spoofing is off. It does not replace the game's DLSS implementation in this setup. This project is not affiliated with NVIDIA.
 
