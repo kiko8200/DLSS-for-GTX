@@ -1,2 +1,7 @@
 .build/
 
+
+# Release archives are stored outside the source repository.
+/releases/
+/release/
+/DLSS-for-GTX-*.zip

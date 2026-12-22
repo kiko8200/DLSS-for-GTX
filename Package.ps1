@@ -2,7 +2,7 @@
 param(
     [Parameter(Mandatory)][string]$OptiScalerDll,
     [Parameter(Mandatory)][string]$OptiPatcherAsi,
-    [string]$Output = '.build/DLSS-for-GTX-v0.2.0-windows-x64.zip'
+    [string]$Output = (Join-Path $PSScriptRoot '../releases/0.2.0/DLSS-for-GTX-v0.2.0-windows-x64.zip')
 )
 
 $ErrorActionPreference = 'Stop'
