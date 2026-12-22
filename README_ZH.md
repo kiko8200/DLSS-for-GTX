@@ -4,7 +4,7 @@ DLSS for GTX 是一个独立的社区项目，旨在让选定的 NVIDIA GTX GPU 
 
 ## 下载与安装
 
-1. 从本仓库的 GitHub Releases 下载 `DLSS-for-GTX-v0.1-windows-x64.zip`。
+1. 从本仓库的 GitHub Releases 下载 `DLSS-for-GTX-v0.1.0-windows-x64.zip`。
 2. 将压缩包解压到包含游戏 Windows x64 可执行文件的目录，并保留 `plugins` 目录结构。若目录中已有同名文件，请先备份。
 3. 启动游戏，在图形设置中选择 DLSS。按 `Insert` 打开 OptiScaler 叠加层。游戏标题旁出现 `(OP)` 表示 OptiPatcher 报告补丁已应用。`Spoof: OFF` 表示叠加层显示 GPU 伪装已关闭。
 
