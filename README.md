@@ -22,7 +22,7 @@ Designed for Windows 10 and 11. Game compatibility depends on the specific game 
 
 Target hardware includes NVIDIA GTX 10 and 16 series, selected MX series GPUs, CMP 30HX, and P10X. Compatibility should be verified for each device, driver, and game version.
 
-The project author tested on a Lenovo laptop with a GeForce MX450 using the built-in benchmark in *Black Myth: Wukong* and a DLSS indicator. With the game built-in DLSS enabled, the indicator showed preset F by default. With NVIDIA App driver overrides, it showed presets E and K. Preset K significantly reduced frame rate in that test. Preset availability and performance may vary by device and driver.
+A special-case test was conducted on a Lenovo laptop with a GeForce MX450. On this system, an unexpected NVIDIA configuration issue left the DLSS model control editable in NVIDIA App, although it is normally unavailable. In *Black Myth: Wukong*, the DLSS Indicator reported preset F with the game setting, and presets E and K with NVIDIA App driver overrides. Preset K significantly reduced frame rate in this test. These observations apply to this laptop and configuration, and may not represent other GPUs. See the [full MX450 test report](docs/test-report/README.md) for the procedures, screenshots, and results.
 
 ## Uninstall
 
@@ -32,6 +32,4 @@ Close the game and remove the three files included in the package. Restore any b
 
 See [BUILD.md](BUILD.md) for source revisions, dependency setup, and packaging instructions. The included OptiScaler source is licensed under [GPL-3.0](vendor/OptiScaler/LICENSE). OptiPatcher is licensed under [MIT](vendor/OptiPatcher/LICENSE). Third-party component notices and license files are preserved with the upstream source.
 
-## Test report
-
-See the [DLSS for GTX test report](docs/test-report/README.md) for the MX450 test setup, procedures, indicator results, and screenshots. [中文测试报告](docs/test-report/README.zh-CN.md).
+[DLSS for GTX test report](docs/test-report/README.md) for the MX450 test setup, procedures, indicator results, and screenshots. [中文测试报告](docs/test-report/README.zh-CN.md).

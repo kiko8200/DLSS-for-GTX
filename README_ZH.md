@@ -20,7 +20,7 @@ DLSS for GTX 是一个独立的社区项目，旨在让选定的 NVIDIA GTX GPU 
 
 目标硬件包括 NVIDIA GTX 10 系列和 16 系列、部分 MX 系列 GPU、CMP 30HX 和 P10X。兼容性需根据设备、驱动和游戏版本分别验证。
 
-项目作者在一台搭载 GeForce MX450 的联想笔记本上，使用《黑神话：悟空》内置基准测试和 DLSS 指示器进行了测试。启用游戏内置 DLSS 后，默认设置下指示器显示预设 F。使用 NVIDIA App 驱动覆盖后，指示器显示预设 E 和 K。在该测试中，预设 K 明显降低帧率。预设是否可用及其性能表现可能因设备和驱动而异。
+本项目的一项特殊案例测试在一台搭载 GeForce MX450 的联想笔记本上进行。该设备出现了异常的 NVIDIA 配置行为：NVIDIA App 中的 DLSS 模型选项可以修改，而通常该选项不可用。在《黑神话：悟空》中，DLSS 指示器在使用游戏内置设置时报告预设 F，使用 NVIDIA App 驱动覆盖时报告预设 E 和 K。本次测试中预设 K 明显降低帧率。这些观察仅适用于该笔记本和测试配置，未必代表其他 GPU。完整步骤、截图和结果请见 [MX450 特殊案例测试报告](docs/test-report/README.zh-CN.md)。
 
 ## 卸载
 
@@ -29,7 +29,3 @@ DLSS for GTX 是一个独立的社区项目，旨在让选定的 NVIDIA GTX GPU 
 ## 源码与许可
 
 [BUILD.md](BUILD.md) 记录了源码版本、依赖准备和打包步骤。OptiScaler 源码采用 [GPL-3.0](vendor/OptiScaler/LICENSE) 许可，OptiPatcher 采用 [MIT](vendor/OptiPatcher/LICENSE) 许可。上游源码中的第三方组件声明和许可证文件均予以保留。
-
-## 测试报告
-
-查看 [MX450 测试报告](docs/test-report/README.zh-CN.md)，其中包含测试环境、步骤、指示器结果和截图。 [English test report](docs/test-report/README.md).
