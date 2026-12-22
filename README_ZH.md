@@ -5,6 +5,7 @@
 [![Release](https://img.shields.io/github/v/release/kiko8200/DLSS-for-GTX?label=release&logo=github&logoColor=white)](https://github.com/kiko8200/DLSS-for-GTX/releases)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%28Wine%2FProton%29-blue?logo=linux&logoColor=white)](vendor/OptiScaler/setup_linux.sh)
 [![API](https://img.shields.io/badge/API-DX11%20%7C%20DX12%20%7C%20Vulkan-blue)](vendor/OptiScaler/README.md#supported-upscalers)
+[![NVIDIA DLSS](https://img.shields.io/badge/NVIDIA-DLSS-76B900?logo=nvidia&logoColor=white)](https://www.nvidia.com/en-us/geforce/technologies/dlss/)
 [![OptiScaler](https://img.shields.io/badge/OptiScaler-0.9.5-green)](vendor/OptiScaler/README.md)
 
 
