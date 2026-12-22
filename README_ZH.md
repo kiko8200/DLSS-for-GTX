@@ -29,3 +29,7 @@ DLSS for GTX 是一个独立的社区项目，旨在让选定的 NVIDIA GTX GPU 
 ## 源码与许可
 
 [BUILD.md](BUILD.md) 记录了源码版本、依赖准备和打包步骤。OptiScaler 源码采用 [GPL-3.0](vendor/OptiScaler/LICENSE) 许可，OptiPatcher 采用 [MIT](vendor/OptiPatcher/LICENSE) 许可。上游源码中的第三方组件声明和许可证文件均予以保留。
+
+## 测试报告
+
+查看 [MX450 测试报告](docs/test-report/README.zh-CN.md)，其中包含测试环境、步骤、指示器结果和截图。 [English test report](docs/test-report/README.md).

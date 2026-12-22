@@ -31,3 +31,7 @@ Close the game and remove the three files included in the package. Restore any b
 ## Source and licenses
 
 See [BUILD.md](BUILD.md) for source revisions, dependency setup, and packaging instructions. The included OptiScaler source is licensed under [GPL-3.0](vendor/OptiScaler/LICENSE). OptiPatcher is licensed under [MIT](vendor/OptiPatcher/LICENSE). Third-party component notices and license files are preserved with the upstream source.
+
+## Test report
+
+See the [DLSS for GTX test report](docs/test-report/README.md) for the MX450 test setup, procedures, indicator results, and screenshots. [中文测试报告](docs/test-report/README.zh-CN.md).
