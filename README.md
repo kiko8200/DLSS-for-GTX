@@ -2,7 +2,7 @@
 
 [简体中文](README_ZH.md)
 
-An independent community compatibility project intended to enable in-game DLSS super resolution on selected NVIDIA GTX GPUs. Version 0.1.0 packages OptiScaler 0.9.5, OptiPatcher, and a project-specific configuration for testing. This project is not affiliated with NVIDIA.
+An independent community project intended to enable games to use NVIDIA's official DLSS Super Resolution on selected NVIDIA GTX GPUs. OptiPatcher applies game-specific patches that expose the game's DLSS options. When DLSS is selected, rendering uses the game's integrated NVIDIA DLSS implementation. OptiScaler 0.9.5 is included to load `OptiPatcher.asi` and provide an overlay for checking plugin status and confirming that GPU spoofing is off. It does not replace the game's DLSS implementation in this setup. This project is not affiliated with NVIDIA.
 
 ## Download and install
 
@@ -12,9 +12,9 @@ An independent community compatibility project intended to enable in-game DLSS s
 
 | File | Purpose |
 | --- | --- |
-| `version.dll` | OptiScaler 0.9.5 loaded under a Windows DLL proxy name |
-| `OptiScaler.ini` | Project configuration that enables ASI plugin loading and disables frame generation and related GPU spoofing options |
-| `plugins/OptiPatcher.asi` | Exposes DLSS inputs in supported game versions |
+| `version.dll` | OptiScaler 0.9.5, used to load the ASI plugin and display status in its overlay |
+| `OptiScaler.ini` | Enables ASI plugin loading and keeps frame generation and GPU spoofing disabled for this setup |
+| `plugins/OptiPatcher.asi` | Applies game-specific patches to expose the game DLSS options in supported versions |
 
 ## Compatibility and testing
 
@@ -22,7 +22,7 @@ Designed for Windows 10 and 11. Game compatibility depends on the specific game 
 
 Target hardware includes NVIDIA GTX 10 and 16 series, selected MX series GPUs, CMP 30HX, and P10X. Compatibility should be verified for each device, driver, and game version.
 
-The project author tested on a Lenovo laptop with a GeForce MX450 using the built-in benchmark in *Black Myth: Wukong* and a DLSS indicator. The game showed preset F with default settings. With NVIDIA App driver overrides, the indicator showed presets E and K. Preset K significantly reduced frame rate in that test. Preset availability and performance may vary by device and driver.
+The project author tested on a Lenovo laptop with a GeForce MX450 using the built-in benchmark in *Black Myth: Wukong* and a DLSS indicator. With the game built-in DLSS enabled, the indicator showed preset F by default. With NVIDIA App driver overrides, it showed presets E and K. Preset K significantly reduced frame rate in that test. Preset availability and performance may vary by device and driver.
 
 ## Uninstall
 
