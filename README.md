@@ -1,10 +1,10 @@
 # DLSS for GTX
 
-An independent community compatibility project intended to enable in-game DLSS super resolution on selected NVIDIA GTX GPUs. Version 0.1 packages OptiScaler 0.9.5, OptiPatcher, and a project-specific configuration for testing. This project is not affiliated with NVIDIA.
+An independent community compatibility project intended to enable in-game DLSS super resolution on selected NVIDIA GTX GPUs. Version 0.1.0 packages OptiScaler 0.9.5, OptiPatcher, and a project-specific configuration for testing. This project is not affiliated with NVIDIA.
 
 ## Download and install
 
-1. Download `DLSS-for-GTX-v0.1-windows-x64.zip` from this repository's GitHub Releases.
+1. Download `DLSS-for-GTX-v0.1.0-windows-x64.zip` from this repository's GitHub Releases.
 2. Extract the archive into the game directory containing the Windows x64 game executable. Preserve the `plugins` folder structure. Back up any files with matching names before installation.
 3. Launch the game and select DLSS in its graphics settings. Press `Insert` to open the OptiScaler overlay. `(OP)` beside the game title indicates that OptiPatcher reports its patch was applied. `Spoof: OFF` indicates that the overlay reports GPU spoofing is disabled.
 
@@ -34,7 +34,7 @@ See [BUILD.md](BUILD.md) for source revisions, dependency setup, and packaging i
 
 # 中文说明
 
-DLSS for GTX 是一个独立的社区兼容性项目，旨在让选定的 NVIDIA GTX GPU 支持游戏内 DLSS 超分辨率功能。v0.1 将 OptiScaler 0.9.5、OptiPatcher 和项目配置打包，用于兼容性测试。本项目与 NVIDIA 无关联。
+DLSS for GTX 是一个独立的社区兼容性项目，旨在让选定的 NVIDIA GTX GPU 支持游戏内 DLSS 超分辨率功能。v0.1.0 将 OptiScaler 0.9.5、OptiPatcher 和项目配置打包，用于兼容性测试。本项目与 NVIDIA 无关联。
 
 ## 下载与安装
 
