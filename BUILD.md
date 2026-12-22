@@ -33,7 +33,7 @@ msbuild .build/OptiPatcher/OptiPatcher.sln /m /p:Configuration=Release /p:Platfo
 
 ## 发布 v0.1
 
-`release/DLSS-for-GTX-v0.1-windows-x64.zip` 包含现有 v0.1 发布文件。创建 GitHub Release 时上传该 ZIP，并保留仓库中的源码快照和许可文件。压缩包内的 `licenses` 目录带有上游许可及源码出处。
+[GitHub Releases](https://github.com/kiko8200/DLSS-for-GTX/releases) 提供预编译包，源码仓库不包含发布 ZIP。打包脚本默认将 `DLSS-for-GTX-v0.1.0-windows-x64.zip` 输出到 `.build/`，创建 GitHub Release 时上传该 ZIP。压缩包内的 `licenses` 目录带有上游许可及源码出处。
 
 归档中的运行文件 SHA-256：
 

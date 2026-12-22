@@ -1,7 +1,7 @@
 param(
     [Parameter(Mandatory)][string]$OptiScalerDll,
     [Parameter(Mandatory)][string]$OptiPatcherAsi,
-    [string]$Output = '.build/DLSS-for-GTX-v0.1-windows-x64.zip'
+    [string]$Output = '.build/DLSS-for-GTX-v0.1.0-windows-x64.zip'
 )
 
 $ErrorActionPreference = 'Stop'
