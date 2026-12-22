@@ -13,17 +13,19 @@ DLSS for GTX 是一个独立的社区项目，旨在让选定的 NVIDIA GTX GPU 
 
 ## 下载与安装
 
-1. 从本仓库的 GitHub Releases 下载 `DLSS-for-GTX-v0.1.0-windows-x64.zip`。
-2. 将压缩包直接解压到游戏实际运行的 exe 文件所在目录，使 version.dll 和 OptiScaler.ini 与该 exe 位于同一目录，并保留 `plugins` 目录结构。若目录中已有同名文件，请先备份。
-Linux 的 Wine/Proton 环境需为本包配置 version DLL 加载覆盖，可在 Steam 启动选项中填写 WINEDLLOVERRIDES="version=n,b" %COMMAND%。
+1. 从本仓库的 GitHub Releases 下载 `DLSS-for-GTX-v0.2.0-windows-x64.zip`。
+2. 将压缩包直接解压到游戏实际运行的 exe 文件所在目录，使 dxgi.dll 和 OptiScaler.ini 与该 exe 位于同一目录，并保留 `plugins` 目录结构。若目录中已有同名文件，请先备份。
+Linux 的 Wine/Proton 环境需为本包配置 dxgi DLL 加载覆盖，可在 Steam 启动选项中填写 WINEDLLOVERRIDES="dxgi=n,b" %COMMAND%。
 
 3. 启动游戏，在图形设置中选择 DLSS。按 `Insert` 打开 OptiScaler 叠加层。游戏标题旁出现 `(OP)` 表示 OptiPatcher 报告补丁已应用。`Spoof: OFF` 表示叠加层显示 GPU 伪装已关闭。
 
 | 文件 | 用途 |
 | --- | --- |
-| `version.dll` | OptiScaler 0.9.5，用于加载 ASI 插件并在叠加层显示状态 |
+| `dxgi.dll` | OptiScaler 0.9.5，用于加载 ASI 插件并在叠加层显示状态 |
 | `OptiScaler.ini` | 启用 ASI 插件加载，并在此配置中关闭帧生成和 GPU 伪装 |
 | `plugins/OptiPatcher.asi` | 在受支持的游戏版本中应用专用补丁，公开游戏内 DLSS 选项 |
+
+压缩包另包含 `Uninstall.bat`、`Uninstall.sh` 和各组件许可文件。
 
 ## 兼容性与测试
 
@@ -35,8 +37,12 @@ Linux 的 Wine/Proton 环境需为本包配置 version DLL 加载覆盖，可在
 
 ## 卸载
 
-关闭游戏后，删除压缩包中的三个文件。如果安装时替换了已有文件，请恢复备份。
+关闭游戏后，在游戏 exe 目录运行 Windows 卸载脚本 `Uninstall.bat`。Linux 用户在该目录运行 `sh ./Uninstall.sh`，并移除 `dxgi` 的 Wine/Proton 加载覆盖。脚本删除本包的运行文件、许可文件和卸载脚本，共用目录仅在为空时移除。若安装时替换了已有文件，请恢复备份。
+
+从 v0.1.0 升级时，先移除旧包的 `version.dll`，再解压 v0.2.0。安装前请备份已有同名文件。
 
 ## 源码与许可
+
+本项目自有打包和卸载脚本采用 [MIT 许可](LICENSE)。各组件许可范围详见 [LICENSE-SCOPE.md](LICENSE-SCOPE.md)。
 
 [BUILD.md](BUILD.md) 记录了源码版本、依赖准备和打包步骤。OptiScaler 源码采用 [GPL-3.0](vendor/OptiScaler/LICENSE) 许可，OptiPatcher 采用 [MIT](vendor/OptiPatcher/LICENSE) 许可。上游源码中的第三方组件声明和许可证文件均予以保留。
