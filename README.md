@@ -2,9 +2,9 @@
 
 [English](README.md) | [简体中文](README_ZH.md)
 
-[![Release](https://img.shields.io/github/v/release/kiko8200/DLSS-for-GTX)](https://github.com/kiko8200/DLSS-for-GTX/releases)
-[![Upstream platforms](https://img.shields.io/badge/upstream-Windows%20%7C%20Linux%20%28Wine%2FProton%29-blue)](vendor/OptiScaler/setup_linux.sh)
-[![Upstream APIs](https://img.shields.io/badge/upstream%20APIs-DX11%20%7C%20DX12%20%7C%20Vulkan-blue)](vendor/OptiScaler/README.md#supported-upscalers)
+[![Release](https://img.shields.io/github/v/release/kiko8200/DLSS-for-GTX?label=release&logo=github&logoColor=white)](https://github.com/kiko8200/DLSS-for-GTX/releases)
+[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%28Wine%2FProton%29-blue?logo=linux&logoColor=white)](vendor/OptiScaler/setup_linux.sh)
+[![API](https://img.shields.io/badge/API-DX11%20%7C%20DX12%20%7C%20Vulkan-blue)](vendor/OptiScaler/README.md#supported-upscalers)
 [![OptiScaler](https://img.shields.io/badge/OptiScaler-0.9.5-green)](vendor/OptiScaler/README.md)
 
 
