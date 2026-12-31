@@ -10,26 +10,22 @@
 
 An independent community compatibility project using game-specific OptiPatcher patches to expose a game's integrated DLSS options on selected NVIDIA GTX and contemporary GPUs. Compatibility depends on the device, driver and game version. This project is not affiliated with NVIDIA.
 
-## Install v0.3.0
-
-Starting with v0.3.0, a single `dxgi.dll` includes OptiPatcher. OptiScaler, external ASI plugins, INI configuration and the OptiScaler overlay are no longer required. The release ZIP contains only `dxgi.dll`.
-
-1. Download the v0.3.0 `dxgi.dll` or `DLSS-for-GTX-v0.3.0-windows-x64.zip` from [Releases](https://github.com/kiko8200/DLSS-for-GTX/releases), when published.
-2. Close the game and place `dxgi.dll` beside its actual Windows x64 executable. Back up existing files; do not overwrite another tool's proxy.
-3. Launch the game. On the first DXGI call, the DLL automatically creates or appends to `dfg.log` beside itself. A newly generated log, or new `SESSION_START` / `DLL_LOADED` entries, confirms this component loaded. The directory must be writable.
-4. Check `PATCH_SUMMARY`: `UNLOCK_PATCH_APPLIED` confirms the unlock patch was applied; `NO_PATCH_APPLIED` means no patch was applied, possibly because the game or version is unsupported. Loading and patch success are distinct. Select DLSS in the game settings.
-
-Logging is always enabled without an INI switch. It records initialization, DXGI forwarding and patch results, with no periodic gameplay logging or DLSS frame execution detection. Each launch usually appends less than 1 KB, but repeated launches accumulate. Delete the log with the game closed to reset it; the next run recreates it. An old log alone does not confirm the current launch loaded the DLL; check timestamps or new session entries.
-
-## Upgrade and uninstall
-
-Before upgrading from v0.1/v0.2 or pre-1, close the game, back up and remove the old files installed by this project: `version.dll` or `dxgi.dll`, `OptiScaler.ini`, `plugins/OptiPatcher.asi`, and `dfg-log.ini`. Leave other tools' files intact. v0.3.0 ignores `dfg-log.ini`.
-
-To uninstall v0.3.0, close the game and delete the installed `dxgi.dll` and generated `dfg.log`. Restore any original DLL backup if applicable.
-
 ## Compatibility and testing
 
 The standalone proxy currently targets Windows x64. Previous OptiScaler Vulkan and Linux/Wine/Proton support does not establish compatibility for this standalone version. Forwarded DXGI exports are generated from the build system; other Windows versions require verification. Devices and games still require individual testing. This project does not add hardware capabilities or an alternative upscaling backend. Avoid games running anti-cheat software.
+
+### Target GPU range
+
+| GPU | Current evidence |
+| --- | --- |
+| GeForce MX450 | Screenshots document a Cyberpunk 2077 test with the earlier OptiScaler setup; no v0.3.0 standalone DLL benchmark is available |
+| GTX 10 series | Target range; requires validation by model, driver, and game version |
+| GTX 16 series | Target range; requires validation by model, driver, and game version |
+| Other MX series | Target range; requires validation by model, driver, and game version |
+| CMP 30HX | Target range; requires validation by model, driver, and game version |
+| P10X series | Target range; requires validation by model, driver, and game version |
+
+This table carries forward the project's earlier target GPU list. Inclusion does not establish v0.3.0 compatibility. Whether a game exposes DLSS also depends on OptiPatcher support for that game version.
 
 A user-provided pre-1 Black Myth: Wukong log confirmed two verified patch writes, followed by a short built-in benchmark run. This does not establish full stability, image quality or performance. The updated [MX450 report](docs/test-report/README_EN.md) documents Cyberpunk 2077 using an OptiScaler-based setup, not a direct v0.3.0 standalone benchmark. See [v0.3.0 validation](docs/VALIDATION-0.3.0.md).
 
