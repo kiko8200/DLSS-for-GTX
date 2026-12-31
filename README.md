@@ -48,4 +48,4 @@ pre-1 的《黑神话：悟空》用户日志确认两处补丁核验成功，�
 
 ## 构建与许可
 
-见 [BUILD.md](BUILD.md)。项目原创代码采用 [MIT](LICENSE)，内置 OptiPatcher 保留其 [MIT 许可](vendor/OptiPatcher/LICENSE)。为保持单 DLL 分发，两份完整许可分别嵌入 DLL 的 RCDATA 资源 101（OptiPatcher）和 102（项目）。历史 OptiScaler 源码保留原 GPL-3.0 许可，但不参与 v0.3.0 构建。详见 [许可范围](LICENSE-SCOPE.md)。
+见 [BUILD.md](BUILD.md)。项目原创代码采用 [MIT](LICENSE)，内置 OptiPatcher 保留其 [MIT 许可](vendor/OptiPatcher/LICENSE)。为保持单 DLL 分发，两份完整许可分别嵌入 DLL 的 RCDATA 资源 101（OptiPatcher）和 102（项目）。历史版本使用过 OptiScaler；其源码及 GPL-3.0 许可见[上游 v0.9.5](https://github.com/optiscaler/OptiScaler/tree/90d9568d576d93ebb2d6c1c207596d21e9900651)。v0.3.0 不编译或链接 OptiScaler。详见 [许可范围](LICENSE-SCOPE.md)。

@@ -48,4 +48,4 @@ One supplied result per configuration; minimum FPS is not 1% Low. E uses a diffe
 
 ## Build and licenses
 
-See [BUILD.md](BUILD.md). Original project code uses [MIT](LICENSE); included OptiPatcher code retains its [MIT license](vendor/OptiPatcher/LICENSE). Both full license texts are embedded as DLL RCDATA resources 101 (OptiPatcher) and 102 (project) to support single-DLL distribution. Historical OptiScaler sources retain GPL-3.0 but are not built into v0.3.0. See [license scope](LICENSE-SCOPE.md).
+See [BUILD.md](BUILD.md). Original project code uses [MIT](LICENSE); included OptiPatcher code retains its [MIT license](vendor/OptiPatcher/LICENSE). Both full license texts are embedded as DLL RCDATA resources 101 (OptiPatcher) and 102 (project) to support single-DLL distribution. Earlier releases used OptiScaler. Its source and GPL-3.0 license are available from the [upstream v0.9.5 revision](https://github.com/optiscaler/OptiScaler/tree/90d9568d576d93ebb2d6c1c207596d21e9900651). v0.3.0 does not compile or link OptiScaler. See [license scope](LICENSE-SCOPE.md).
