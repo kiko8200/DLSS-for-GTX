@@ -1,6 +1,6 @@
 # DLSS for GTX
 
-[English](README.md) | [简体中文](README_ZH.md)
+[简体中文](README.md) | [English](README.en.md)
 
 DLSS for GTX 是独立的社区兼容性项目，面向部分 NVIDIA GTX 及同代 GPU，使用 OptiPatcher 的游戏专用补丁公开游戏自带的 DLSS 选项。实际兼容性取决于显卡、驱动和游戏版本。本项目与 NVIDIA 无关联。
 
@@ -25,7 +25,20 @@ v0.3.0 开始使用单个 `dxgi.dll`，内置 OptiPatcher，不再需要 OptiSca
 
 当前独立代理面向 Windows x64。此前 OptiScaler 的 Vulkan、Linux/Wine/Proton 支持范围不代表此独立版本已验证兼容。DXGI 导出按构建系统生成，其他 Windows 版本需要验证。游戏与硬件适配仍需逐项测试；本项目不会凭空增加硬件能力，也不提供替代超分后端。避免在启用反作弊的游戏中使用。
 
-pre-1 的《黑神话：悟空》用户日志确认两处补丁核验成功，用户短暂运行了内置性能测试；这不等同于完整稳定性、画质或性能验证。历史 [MX450 测试报告](docs/test-report/README.zh-CN.md) 属于此前环境，不能替代 v0.3.0 的运行验证。详见 [v0.3.0 验证记录](docs/VALIDATION-0.3.0.md)。
+pre-1 的《黑神话：悟空》用户日志确认两处补丁核验成功，用户短暂运行了内置性能测试；这不等同于完整稳定性、画质或性能验证。详见 [v0.3.0 验证记录](docs/VALIDATION-0.3.0.md)。
+
+## MX450 实测：《赛博朋克 2077》
+
+以下数据来自新版测试报告的游戏内置基准测试截图：联想 Yoga 14sIHU 2021、MX450 2 GB、i5-11300H、16 GB 内存、Windows 10、驱动 621.01，游戏版本 2.51。输出为 1920 × 1080 窗口模式，纹理低，关闭帧生成、光线追踪和光线重构。
+
+| 模型选择方式 | 指示器预设 | DLSS 画质档 | 平均 FPS | 最低 FPS | 最高 FPS | 结果截图 |
+| --- | --- | --- | ---: | ---: | ---: | --- |
+| 游戏设置：卷积神经网络 | E | 自动 | 10.07 | 8.37 | 11.79 | [原图](docs/test-report/cyberpunk2077/image9.png) |
+| NVIDIA App 驱动覆盖 | F | 超级性能 | 11.70 | 10.03 | 13.95 | [原图](docs/test-report/cyberpunk2077/image12.png) |
+| 游戏设置：Transformer Gen 1 | J | 超级性能 | 4.26 | 3.99 | 4.51 | [原图](docs/test-report/cyberpunk2077/image14.png) |
+| NVIDIA App 驱动覆盖 | K | 超级性能 | 4.22 | 3.98 | 4.48 | [原图](docs/test-report/cyberpunk2077/image17.png) |
+
+每组为一份基准测试结果，最低 FPS 并非 1% Low。E 使用“自动”，其余使用“超级性能”，不能将 E 与 F 的差异全部归因于预设；没有原生或 FSR 帧率对照，不据此计算 DLSS 性能提升。截图使用 OptiScaler 0.9.5 查看状态，未标明项目包版本，因此不作为 v0.3.0 独立 DLL 的直接性能测试。J、K 在该配置下约为 4.2 FPS，作者不建议使用。设置、指示器及原始结果见[完整中文测试报告](docs/test-report/README.md)。
 
 ## 构建与许可
 
