@@ -5,3 +5,6 @@
 /releases/
 /release/
 /DLSS-for-GTX-*.zip
+
+# Local agent instructions
+/AGENTS.md

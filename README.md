@@ -4,7 +4,8 @@
 
 [![Release](https://img.shields.io/github/v/release/kiko8200/DLSS-for-GTX?label=release&logo=github&logoColor=white)](https://github.com/kiko8200/DLSS-for-GTX/releases)
 [![Platform](https://img.shields.io/badge/platform-Windows%20x64-0078D4?logo=windows&logoColor=white)](docs/VALIDATION-0.3.0.md)
-[![API](https://img.shields.io/badge/API-DXGI-blue)](docs/VALIDATION-0.3.0.md)
+[![API](https://img.shields.io/badge/API-DirectX%2011%20%7C%2012-blue)](docs/VALIDATION-0.3.0.md)
+[![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![NVIDIA DLSS](https://img.shields.io/badge/NVIDIA-DLSS-76B900?logo=nvidia&logoColor=white)](https://www.nvidia.com/en-us/geforce/technologies/dlss/)
 
 DLSS for GTX 是独立的社区兼容性项目，面向部分 NVIDIA GTX 及同代 GPU，使用 OptiPatcher 的游戏专用补丁公开游戏自带的 DLSS 选项。实际兼容性取决于显卡、驱动和游戏版本。本项目与 NVIDIA 无关联。
