@@ -1,6 +1,11 @@
 # DLSS for GTX
 
-[简体中文](README.md) | [English](README.en.md)
+[简体中文](README.md) | [English](README_EN.md)
+
+[![Release](https://img.shields.io/github/v/release/kiko8200/DLSS-for-GTX?label=release&logo=github&logoColor=white)](https://github.com/kiko8200/DLSS-for-GTX/releases)
+[![Platform](https://img.shields.io/badge/platform-Windows%20x64-0078D4?logo=windows&logoColor=white)](docs/VALIDATION-0.3.0.md)
+[![API](https://img.shields.io/badge/API-DXGI-blue)](docs/VALIDATION-0.3.0.md)
+[![NVIDIA DLSS](https://img.shields.io/badge/NVIDIA-DLSS-76B900?logo=nvidia&logoColor=white)](https://www.nvidia.com/en-us/geforce/technologies/dlss/)
 
 An independent community compatibility project using game-specific OptiPatcher patches to expose a game's integrated DLSS options on selected NVIDIA GTX and contemporary GPUs. Compatibility depends on the device, driver and game version. This project is not affiliated with NVIDIA.
 
@@ -25,7 +30,7 @@ To uninstall v0.3.0, close the game and delete the installed `dxgi.dll` and gene
 
 The standalone proxy currently targets Windows x64. Previous OptiScaler Vulkan and Linux/Wine/Proton support does not establish compatibility for this standalone version. Forwarded DXGI exports are generated from the build system; other Windows versions require verification. Devices and games still require individual testing. This project does not add hardware capabilities or an alternative upscaling backend. Avoid games running anti-cheat software.
 
-A user-provided pre-1 Black Myth: Wukong log confirmed two verified patch writes, followed by a short built-in benchmark run. This does not establish full stability, image quality or performance. The updated [MX450 report](docs/test-report/README.en.md) documents Cyberpunk 2077 using an OptiScaler-based setup, not a direct v0.3.0 standalone benchmark. See [v0.3.0 validation](docs/VALIDATION-0.3.0.md).
+A user-provided pre-1 Black Myth: Wukong log confirmed two verified patch writes, followed by a short built-in benchmark run. This does not establish full stability, image quality or performance. The updated [MX450 report](docs/test-report/README_EN.md) documents Cyberpunk 2077 using an OptiScaler-based setup, not a direct v0.3.0 standalone benchmark. See [v0.3.0 validation](docs/VALIDATION-0.3.0.md).
 
 ## MX450 benchmark: Cyberpunk 2077
 
@@ -38,7 +43,7 @@ User-supplied benchmark screenshots: Lenovo Yoga 14sIHU 2021, MX450 2 GB, i5-113
 | Game Transformer Gen 1 | J | Ultra Performance | 4.26 | 3.99 | 4.51 | [Screenshot](docs/test-report/cyberpunk2077/image14.png) |
 | NVIDIA App override | K | Ultra Performance | 4.22 | 3.98 | 4.48 | [Screenshot](docs/test-report/cyberpunk2077/image17.png) |
 
-One supplied result per configuration; minimum FPS is not 1% Low. E uses a different quality mode, so the E/F difference cannot be attributed solely to preset selection. No native-resolution or FSR FPS baseline was supplied. Screenshots use OptiScaler 0.9.5 and do not identify the project package version, so these are not direct v0.3.0 standalone measurements. See the [full report](docs/test-report/README.en.md).
+One supplied result per configuration; minimum FPS is not 1% Low. E uses a different quality mode, so the E/F difference cannot be attributed solely to preset selection. No native-resolution or FSR FPS baseline was supplied. Screenshots use OptiScaler 0.9.5 and do not identify the project package version, so these are not direct v0.3.0 standalone measurements. See the [full report](docs/test-report/README_EN.md).
 
 ## Build and licenses
 

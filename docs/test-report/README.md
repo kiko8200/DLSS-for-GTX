@@ -1,6 +1,6 @@
 # DLSS for GTX 测试报告
 
-[简体中文](README.md) | [English](README.en.md)
+[简体中文](README.md) | [English](README_EN.md)
 
 本报告根据项目目录中新版《测试报告.docx》的文字与原始截图整理，测试对象为《赛博朋克 2077》2.51。四组测试中，DLSS 指示器分别显示预设 E、F、J、K。
 

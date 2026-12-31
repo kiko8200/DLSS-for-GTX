@@ -1,8 +1,8 @@
 # DLSS for GTX benchmark report
 
-[简体中文](README.md) | [English](README.en.md)
+[简体中文](README.md) | [English](README_EN.md)
 
-Updated from the user's new 测试报告.docx, covering Cyberpunk 2077 2.51. This setup uses OptiScaler 0.9.5-final (90d9568) with Spoof: Off. The report does not identify the DLSS-for-GTX package version; it is not a direct benchmark of the standalone v0.3.0 DLL. The default, detailed report is [Chinese](README.md), with all original screenshots.
+Updated from the user's new 测试报告.docx, covering Cyberpunk 2077 2.51. This setup uses OptiScaler 0.9.5-final (90d9568) with Spoof: Off. The report does not identify the DLSS-for-GTX package version; it is not a direct benchmark of the standalone v0.3.0 DLL. The original screenshots are included below in both language versions.
 
 ## Environment
 
@@ -34,4 +34,55 @@ E uses Auto while F/J/K use Ultra Performance. The E indicator capture shows 128
 
 The captures document E/J selection through the game and F/K through NVIDIA App overrides on this system. J and K average approximately 4.2 FPS; the author advises against these presets on this configuration. These results do not establish general GTX compatibility, playable performance, or a universal performance gain.
 
-The source does not specify the test date, package version, power/thermal conditions or repeated-run statistics. The source's broader observations about indicator behavior with other loading tools should not be treated as universal rules. All original evidence and setup captures are included in the [detailed Chinese report](README.md).
+The source does not specify the test date, package version, power/thermal conditions or repeated-run statistics. The source's broader observations about indicator behavior with other loading tools should not be treated as universal rules. The original evidence and setup captures are reproduced below.
+
+## Original screenshots
+
+The screenshots below retain the original report's evidence in test order. On-screen labels are in Chinese.
+
+![DLSS Super Resolution indicator enabled; frame generation indicator disabled](cyberpunk2077/image1.png)
+
+<details>
+<summary>Device, driver, and pre-test setup</summary>
+
+![System information with the original report's redactions preserved](cyberpunk2077/image2.jpeg)
+
+![NVIDIA App driver version 621.01](cyberpunk2077/image3.png)
+
+![NVIDIA App using the 3D application setting](cyberpunk2077/image4.png)
+
+![Game settings before unlock showing FSR 2.1](cyberpunk2077/image5.png)
+
+![Game settings after unlock showing DLSS options](cyberpunk2077/image6.png)
+
+</details>
+
+### Test 1: Game setting, preset E
+
+![OptiScaler status with Spoof Off and DLSS indicator preset E](cyberpunk2077/image7.png)
+
+![DLSS indicator showing E, default, and 1280 × 720 input](cyberpunk2077/image8.png)
+
+![Benchmark result with 10.07 average FPS](cyberpunk2077/image9.png)
+
+### Test 2: NVIDIA App override, preset F
+
+![NVIDIA App selecting preset F](cyberpunk2077/image10.png)
+
+![DLSS indicator showing F and nvapp_override](cyberpunk2077/image11.png)
+
+![Benchmark result with 11.70 average FPS](cyberpunk2077/image12.png)
+
+### Test 3: Game Transformer Gen 1, preset J
+
+![DLSS indicator showing J and default](cyberpunk2077/image13.png)
+
+![Benchmark result with 4.26 average FPS](cyberpunk2077/image14.png)
+
+### Test 4: NVIDIA App override, preset K
+
+![NVIDIA App selecting preset K](cyberpunk2077/image15.png)
+
+![DLSS indicator showing K and nvapp_override](cyberpunk2077/image16.png)
+
+![Benchmark result with 4.22 average FPS](cyberpunk2077/image17.png)
