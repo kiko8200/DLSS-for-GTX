@@ -88,9 +88,7 @@ NVIDIA App 选择预设 F。指示器显示 `Render Preset: F` 和 `nvapp_overri
 
 ## 测试三：游戏选择 Transformer 模型 Gen 1，指示器显示 J
 
-NVIDIA App 使用 3D 应用程序设置，游戏切换为 Transformer 模型 Gen 1，DLSS 画质为“超级性能”。指示器显示 `Render Preset: J` 和 `default`。
-
-原报告在这一组同时写了“驱动覆盖未启用”和“显示处于驱动覆盖状态”，两处文字矛盾。这里以原图 `default` 为依据，记录为游戏默认路径，不标记为 NVIDIA App 驱动覆盖。
+NVIDIA App 选择“使用 3D 应用程序设置”，确认驱动覆盖未启用。在游戏中切换为 Transformer 模型 Gen 1，DLSS 画质选择“超级性能”，然后运行游戏自带的基准测试。DLSS 指示器显示 `Render Preset: J` 和 `default`，表明当前处于驱动未覆盖状态。
 
 ![测试三指示器：J、default](cyberpunk2077/image13.png)
 

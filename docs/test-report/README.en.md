@@ -27,7 +27,7 @@ E uses Auto while F/J/K use Ultra Performance. The E indicator capture shows 128
 
 - E: game CNN, indicator shows E and default. [Indicator](cyberpunk2077/image8.png).
 - F: NVIDIA App override, indicator shows F and nvapp_override. [App setting](cyberpunk2077/image10.png), [indicator](cyberpunk2077/image11.png).
-- J: game Transformer Gen 1, indicator shows J and default. [Indicator](cyberpunk2077/image13.png). The original text inconsistently says both override disabled and override active; this report follows the screenshot and records the default path.
+- J: NVIDIA App uses the 3D application setting with driver override disabled. The game uses Transformer Gen 1 and Ultra Performance. The indicator shows J and default, confirming that no driver override is active. [Indicator](cyberpunk2077/image13.png).
 - K: NVIDIA App override, indicator shows K and nvapp_override, although the game result page retains the CNN label. [App setting](cyberpunk2077/image15.png), [indicator](cyberpunk2077/image16.png). The game label does not negate the observed override.
 
 ## Conclusion and limits
