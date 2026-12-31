@@ -1,45 +1,21 @@
-# 构建与发布
+# 构建 v0.3.0
 
-## 源码对应关系
-
-| 发布文件 | 文件版本资源 | 源码快照 |
-| --- | --- | --- |
-| `dxgi.dll` | OptiScaler.dll，0.9.5.5，0.9.5-final (90d9568) | [OptiScaler 90d9568](https://github.com/optiscaler/OptiScaler/tree/90d9568d576d93ebb2d6c1c207596d21e9900651)，位于 `vendor/OptiScaler` |
-| `plugins/OptiPatcher.asi` | 4acc9a6 | [OptiPatcher 4acc9a6](https://github.com/optiscaler/OptiPatcher/tree/4acc9a65a67d71c36c54a738682b0fcab8b73340)，位于 `vendor/OptiPatcher` |
-
-提交号由原始源码 ZIP 的归档注释与发布文件的 Windows 版本资源交叉核对。重新构建的文件可能携带不同的构建时间和签名信息。
-
-## 从固定提交构建
-
-使用 Visual Studio 2022 Developer PowerShell。需安装 MSVC v143 C++ 工具集、Windows SDK、MSBuild 和 Git。下列命令在仓库根目录执行。OptiScaler 的七个 Git 子模块通过固定提交的 Git 记录恢复。
+需要 Visual Studio 2022 Build Tools 的 x64 C++ 工具、Windows SDK 和 PowerShell。
 
 ```powershell
-git clone https://github.com/optiscaler/OptiScaler.git .build/OptiScaler
-git -C .build/OptiScaler checkout --detach 90d9568d576d93ebb2d6c1c207596d21e9900651
-git -C .build/OptiScaler submodule update --init --recursive
-
-git clone https://github.com/optiscaler/OptiPatcher.git .build/OptiPatcher
-git -C .build/OptiPatcher checkout --detach 4acc9a65a67d71c36c54a738682b0fcab8b73340
-
-msbuild .build/OptiScaler/OptiScaler.sln /m /p:Configuration=Release /p:Platform=x64 /p:PostBuildEventUseInBuild=false
-msbuild .build/OptiPatcher/OptiPatcher.sln /m /p:Configuration=Release /p:Platform=x64
+./Build.ps1
+./Test.ps1
+./Package.ps1
 ```
 
-两项构建成功后，将各自 `x64/Release` 下的 `OptiScaler.dll` 和 `OptiPatcher.asi` 传给打包脚本。脚本把前者以 `dxgi.dll` 名称放入 ZIP，并使用本仓库的 `config/OptiScaler.ini`。
+Build.ps1 仅编译 src/standalone 和 vendor/OptiPatcher/OptiPatcher 中的本地源码，不构建 OptiScaler，也不下载依赖。输出 .build/runtime-0.3.0/dxgi.dll，文件版本为 0.3.0。补丁表直接包含本地 OptiPatcher dllmain.cpp；用新的写入器核验补丁字节、页保护恢复和指令缓存刷新。上游扫描器的一字节越界读取修正仅作用于生成的构建副本。
 
-```powershell
-.\Package.ps1 -OptiScalerDll .build/OptiScaler/x64/Release/OptiScaler.dll -OptiPatcherAsi .build/OptiPatcher/x64/Release/OptiPatcher.asi
-```
+DXGI 转发表按构建机器的系统 DLL 生成，保留名称和对应 ordinal。MASM 跳板保存寄存器参数，在首次调用时完成初始化，然后转发到系统 DXGI。其他 Windows 版本和非 DXGI 加载路径需单独验证。
 
-## 发布 v0.2.0
+默认追加写入 DLL 同目录的 dfg.log，不读取 INI，不输出固定的 DLSS_RUNTIME 提示。无目录写权限时可能无法生成日志，但不会因此禁止补丁。
 
-[GitHub Releases](https://github.com/kiko8200/DLSS-for-GTX/releases) 提供预编译包，源码仓库不包含发布 ZIP。打包脚本默认将 `DLSS-for-GTX-v0.2.0-windows-x64.zip` 输出到源码仓库旁的 `../releases/0.2.0/`（当前工作区为 `DLSS-for-GTX/releases/0.2.0/`），创建 GitHub Release 时上传该 ZIP。压缩包内的 `licenses` 目录带有上游许可及源码出处。
+Test.ps1 检查三个 DXGI 工厂接口、合成样本补丁、不匹配路径、无 INI 自动日志、旧 Enabled=0 INI 被忽略、两次进程启动追加日志、每个进程仅初始化一次，以及两份嵌入许可。它不验证真实游戏的 DLSS 渲染。
 
-归档中的运行文件 SHA-256：
+Package.ps1 默认生成仓库外 ../releases/0.3.0/DLSS-for-GTX-v0.3.0-windows-x64.zip，压缩包仅包含 dxgi.dll。已有同名 ZIP 时会拒绝覆盖。项目和 OptiPatcher 的完整 MIT 许可嵌入 RCDATA 102 和 101，无需额外文件。可将该 DLL 单独作为 Release 资产上传。
 
-| 文件 | SHA-256 |
-| --- | --- |
-| `dxgi.dll` | `e2300905b2b7e6e14c8c4b02c0c555c4582fafc92a2e36e117ce027b7e259d59` |
-| `plugins/OptiPatcher.asi` | `c8fc02b5d0a43cb1c7701d207127b8d303d802b8a3e0c0b4e8e12158233dbd90` |
-| `OptiScaler.ini` | `904e50dd120d466b057befd3e3eb8bf94ba9966ffee2bc94251072a87be05797` |
-
+这些脚本不会创建 Git 标签或 GitHub Release，也不会推送 Git。历史 v0.2.0 使用 OptiScaler 的构建和包结构不适用于 v0.3.0。
